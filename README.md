@@ -39,6 +39,6 @@ I help product, gaming, interactive, and high-compliance engineering teams turn 
 
 ---
 
-Open to **100% Remote opportunities** starting **January 5, 2027** (**EMEA / CET · EU work rights · Direct, EoR & B2B ready**) across High-Compliance SaaS, Developer Tooling, Interactive Platforms, and Gaming Web/LiveOps.
+Open to **100% Remote opportunities** (**EMEA / CET · EU work rights · Direct, EoR & B2B ready**) across High-Compliance SaaS, Developer Tooling, Interactive Platforms, and Gaming Web/LiveOps.
 
 [Portfolio](https://lucatide.vercel.app) · [LinkedIn](https://linkedin.com/in/lucatide)
